@@ -1,0 +1,118 @@
+#corpofora{
+    background-color: var(--cinza);
+    display:flex;
+    width: 88%;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+
+}
+
+#corpodentro{
+    background-color: var(--claro);
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    width: 80%;
+    border-radius: 30px;
+    align-items: center;
+
+}
+
+#logo {
+    height: 500px;
+    width: 1000px;
+    margin: 40px 0px 20px 0px;
+    border-radius: 20px;
+}
+
+#conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.lista {
+    padding: 20px;
+}
+
+
+
+/*=============IPAD PRO=============*/
+@media (max-width:1300px) {
+    #logo {
+        height: 300px;
+        width:500px;
+    }
+
+    #corpofora{
+        width: 88%;
+        padding: 20px;
+    }
+}
+/*===================================*/
+
+
+
+/*================IPAD===============*/
+@media (max-width:768px) {
+    #logo{
+        height: 300px;
+        width: 500px;
+    }
+}
+/*===================================*/
+
+
+
+/*===========CELULAR=============*/
+@media (max-width: 450px){
+
+    #corpofora{
+        width: 100%;
+        padding: 10px;
+    }
+
+    #corpodentro{
+        width: 90%;
+    }
+
+    #logo{
+        height: 200px;
+        width: 300px;
+    }  
+}
+/*===================================*/
+
+
+
+/*===========MINI-CELULAR=============*/
+@media (max-width: 390px){
+
+    #conteudo > h1{
+        font-size: 25px;
+    } 
+
+    #corpofora{
+        width: 100%;
+        padding: 10px;
+    }
+
+    #corpodentro{
+        width: 90%;
+    }
+
+    #logo{
+        height: 180px;
+        width: 250px;
+    }  
+}
+/*===================================*/
+
+
+
+
+
+
+
